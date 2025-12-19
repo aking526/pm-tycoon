@@ -1,0 +1,17 @@
+--- HEADER SECTION ---
+
+MARKET_NAME|Project Orion Release
+QUESTION|Will the 'Orion' AR Glasses ship before Dec 2025?
+START_PRICE|35.0
+START_VOLATILITY|2.00
+
+--- EVENT BODY (Time | Type | Mag | Dur | Headline) ---
+
+Time | Type            | Mag   | Dur | Headline
+
+10     | TEMPORARY_SPIKE | 15.0  | 15  | Leaked photo of prototype on Twitter
+30     | LINEAR_TREND    | 20.0  | 40  | Reliable supply chain reports indicate mass production
+80     | VOLATILITY_SHIFT| 8.00  | 0   | CEO posts cryptic tweet, market confused
+120    | INSTANT_SHOCK   | -40.0 | 0   | Major component shortage announced, delay confirmed
+150    | LINEAR_TREND    | -10.0 | 20  | Pre-orders are being cancelled
+180    | RESOLUTION      | 0.00  | 0   | Market Resolves NO: Official delay announcement

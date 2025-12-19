@@ -1,0 +1,17 @@
+--- HEADER SECTION ---
+
+MARKET_NAME|2028 Primary Election
+QUESTION|Will Candidate Smith win the nomination?
+START_PRICE|50.0
+START_VOLATILITY|1.0
+
+--- EVENT BODY (Time | Type | Mag | Dur | Headline) ---
+
+Time | Type            | Mag   | Dur | Headline
+
+15     | INSTANT_SHOCK   | -15.0 | 0   | Audio recording of private dinner leaks
+45     | LINEAR_TREND    | 10.0  | 30  | Strong debate performance rallies base
+90     | VOLATILITY_SHIFT| 5.0  | 0   | Polls tighten significantly in swing states
+110    | TEMPORARY_SPIKE | 20.0  | 10  | Major endorsement rumor (later debunked)
+140    | LINEAR_TREND    | 5.0  | 20  | Early voting numbers look positive
+170    | RESOLUTION      | 100.0  | 0   | Market Resolves YES: Nomination secured

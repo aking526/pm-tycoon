@@ -51,3 +51,7 @@ mvn exec:java
 ## Implementation note
 
 The two included markets are currently initialized from embedded scenario data in `Engine.java`. The files in `files/market_data/` document the scenario format and are retained for future external loading.
+
+## Course project
+
+This project was completed as a final project for UPenn CIS 1200.
